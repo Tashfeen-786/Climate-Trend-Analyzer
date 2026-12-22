@@ -87,20 +87,20 @@ def main() -> None:
 
     print("Step 6/7: Generating charts ...")
     charts.temperature_trend_with_moving_average(clean).savefig(
-        os.path.join(graphs_dir, "temperature_trend.png"), dpi=150)
+        os.path.join(graphs_dir, "01_temperature_trend.png"), dpi=150)
     charts.rainfall_analysis_chart(clean).savefig(
-        os.path.join(graphs_dir, "rainfall_analysis.png"), dpi=150)
+        os.path.join(graphs_dir, "02_rainfall_analysis.png"), dpi=150)
     charts.seasonal_heatmap(clean, "temperature").savefig(
-        os.path.join(graphs_dir, "climate_heatmap.png"), dpi=150)
+        os.path.join(graphs_dir, "03_climate_heatmap.png"), dpi=150)
     charts.correlation_heatmap(clean).savefig(
-        os.path.join(graphs_dir, "correlation_analysis.png"), dpi=150)
+        os.path.join(graphs_dir, "04_correlation_analysis.png"), dpi=150)
     charts.anomaly_chart(clean, anomalies, "temperature").savefig(
-        os.path.join(graphs_dir, "anomaly_detection.png"), dpi=150)
+        os.path.join(graphs_dir, "05_anomaly_detection.png"), dpi=150)
     if forecast_result is not None:
         charts.forecast_chart(forecast_result).savefig(
-            os.path.join(graphs_dir, "actual_vs_predicted.png"), dpi=150)
+            os.path.join(graphs_dir, "06_actual_vs_predicted.png"), dpi=150)
     charts.regional_comparison_chart(clean, "temperature").savefig(
-        os.path.join(graphs_dir, "regional_comparison.png"), dpi=150)
+        os.path.join(graphs_dir, "07_regional_comparison.png"), dpi=150)
 
     print("Step 7/7: Writing analytical report ...")
     report = generate_analysis_report(clean, quality, trends, anomalies, forecast_result)

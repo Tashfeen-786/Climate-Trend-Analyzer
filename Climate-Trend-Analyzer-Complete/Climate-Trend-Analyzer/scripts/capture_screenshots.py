@@ -23,17 +23,17 @@ APP_URL = os.environ.get("APP_URL", "http://localhost:8501")
 
 # (sidebar page label, screenshot filename)
 PAGES = [
-    ("Overview Dashboard", "dashboard_overview.png"),
-    ("Dataset Management", "dataset_preview.png"),
-    ("Temperature Analysis", "temperature_trend.png"),
-    ("Rainfall Analysis", "rainfall_analysis.png"),
-    ("Seasonal Analysis", "seasonal_patterns.png"),
-    ("Climate Correlation", "correlation_analysis.png"),
-    ("Anomaly Detection", "anomaly_detection.png"),
-    ("Climate Forecasting", "climate_forecast.png"),
-    ("Regional Comparison", "regional_comparison.png"),
-    ("Reports and Insights", "climate_insights.png"),
-    ("Project Information", "project_information.png"),
+    ("Overview Dashboard", "01_dashboard_overview.png"),
+    ("Dataset Management", "02_dataset_preview.png"),
+    ("Temperature Analysis", "03_temperature_trend.png"),
+    ("Rainfall Analysis", "04_rainfall_analysis.png"),
+    ("Seasonal Analysis", "05_seasonal_patterns.png"),
+    ("Climate Correlation", "06_correlation_analysis.png"),
+    ("Anomaly Detection", "07_anomaly_detection.png"),
+    ("Climate Forecasting", "08_climate_forecast.png"),
+    ("Regional Comparison", "09_regional_comparison.png"),
+    ("Reports and Insights", "10_climate_insights.png"),
+    ("Project Information", "11_project_information.png"),
 ]
 
 
@@ -70,20 +70,20 @@ def main() -> None:
 
         # Extra detail shots on pages with multiple required captures
         goto_page(page, "Dataset Management")
-        page.screenshot(path=os.path.join(OUT_DIR, "data_quality_report.png"), full_page=True)
-        print("Captured data_quality_report.png")
+        page.screenshot(path=os.path.join(OUT_DIR, "12_data_quality_report.png"), full_page=True)
+        print("Captured 12_data_quality_report.png")
 
         goto_page(page, "Seasonal Analysis")
-        page.screenshot(path=os.path.join(OUT_DIR, "climate_heatmap.png"), full_page=True)
-        print("Captured climate_heatmap.png")
+        page.screenshot(path=os.path.join(OUT_DIR, "13_climate_heatmap.png"), full_page=True)
+        print("Captured 13_climate_heatmap.png")
 
         goto_page(page, "Anomaly Detection")
-        page.screenshot(path=os.path.join(OUT_DIR, "anomaly_results.png"), full_page=True)
-        print("Captured anomaly_results.png")
+        page.screenshot(path=os.path.join(OUT_DIR, "14_anomaly_results.png"), full_page=True)
+        print("Captured 14_anomaly_results.png")
 
         goto_page(page, "Climate Forecasting")
-        page.screenshot(path=os.path.join(OUT_DIR, "actual_vs_predicted.png"), full_page=True)
-        print("Captured actual_vs_predicted.png")
+        page.screenshot(path=os.path.join(OUT_DIR, "15_actual_vs_predicted.png"), full_page=True)
+        print("Captured 15_actual_vs_predicted.png")
 
         browser.close()
     print("All screenshots captured.")

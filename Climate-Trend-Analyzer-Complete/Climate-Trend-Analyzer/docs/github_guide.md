@@ -47,10 +47,10 @@ chore: add automated Playwright screenshot capture
 |---|---|---|
 | Day 1 | Project setup + dataset generator | `data/raw/climate_data.csv` preview |
 | Day 2 | Preprocessing pipeline | Data-quality report screenshot |
-| Day 3 | EDA + charts | `images/graphs/temperature_trend.png` |
+| Day 3 | EDA + charts | `images/graphs/01_01_temperature_trend.png` |
 | Day 4 | Trend analysis | Mann-Kendall results table |
 | Day 5 | Anomaly detection | `outputs/analysis/anomalies.csv` |
-| Day 6 | Forecasting | `images/graphs/actual_vs_predicted.png` |
+| Day 6 | Forecasting | `images/graphs/06_06_actual_vs_predicted.png` |
 | Day 7 | Streamlit dashboard | App screenshots in `images/screenshots/` |
 | Day 8 | Tests + documentation | README + `docs/` |
 

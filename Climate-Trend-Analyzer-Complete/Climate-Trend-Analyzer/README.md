@@ -219,23 +219,23 @@ Full details: [`outputs/reports/analysis_report.md`](outputs/reports/analysis_re
 
 | Dashboard overview | Dataset & data quality |
 |---|---|
-| ![Overview](images/screenshots/dashboard_overview.png) | ![Dataset](images/screenshots/dataset_preview.png) |
+| ![Overview](images/screenshots/01_dashboard_overview.png) | ![Dataset](images/screenshots/02_dataset_preview.png) |
 
 | Temperature trend | Rainfall analysis |
 |---|---|
-| ![Temperature](images/screenshots/temperature_trend.png) | ![Rainfall](images/screenshots/rainfall_analysis.png) |
+| ![Temperature](images/screenshots/03_temperature_trend.png) | ![Rainfall](images/screenshots/04_rainfall_analysis.png) |
 
 | Seasonal patterns | Correlation |
 |---|---|
-| ![Seasonal](images/screenshots/seasonal_patterns.png) | ![Correlation](images/screenshots/correlation_analysis.png) |
+| ![Seasonal](images/screenshots/05_seasonal_patterns.png) | ![Correlation](images/screenshots/06_correlation_analysis.png) |
 
 | Anomaly detection | Forecasting |
 |---|---|
-| ![Anomalies](images/screenshots/anomaly_detection.png) | ![Forecast](images/screenshots/climate_forecast.png) |
+| ![Anomalies](images/screenshots/07_anomaly_detection.png) | ![Forecast](images/screenshots/08_climate_forecast.png) |
 
 | Regional comparison | Insights & project info |
 |---|---|
-| ![Regional](images/screenshots/regional_comparison.png) | ![Info](images/screenshots/project_information.png) |
+| ![Regional](images/screenshots/09_regional_comparison.png) | ![Info](images/screenshots/11_project_information.png) |
 
 Analytical charts generated from processed data are in [`images/graphs/`](images/graphs/).
 
