@@ -274,6 +274,25 @@ scoring, additional indicators, automated reporting, live data integration.
 
 ---
 
+## 🚀 Deploy on Render (Free)
+
+This project can be hosted on Render's **Free** web-service plan.
+
+- **Root Directory:** `Climate-Trend-Analyzer-Complete/Climate-Trend-Analyzer`
+- **Runtime:** Python 3.12.8 (pinned in `.python-version`)
+- **Build Command:** `pip install -r requirements.txt`
+- **Start Command:** `streamlit run app/app.py --server.address 0.0.0.0 --server.port $PORT --server.headless true`
+- **Health Check Path:** `/_stcore/health`
+- **Region:** Singapore
+- **Plan:** Free
+
+Connect the GitHub repository to Render, select the `main` branch, and use the
+settings above. Automatic deployment on new commits can remain enabled. The Free
+plan may spin down after inactivity, so the first visit after a quiet period can
+take longer to start.
+
+---
+
 ## 🐙 GitHub Publishing
 
 See [`docs/github_guide.md`](docs/github_guide.md) for step-by-step publishing
